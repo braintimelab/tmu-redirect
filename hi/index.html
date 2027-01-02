@@ -1,19 +1,23 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-primary="https://braintime.science/hi/" data-fallback="https://braintimelab.github.io/hi/">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src https://braintime.science; style-src 'sha256-NmLc9LKACvuKccviq4pn2vDPu47G1yJy7BXEIuC/uT4='; script-src 'sha256-VuNEjf5Hco3gV+DEgK/9nBSdcNzIVyaYp6jRWhheBuU='">
+<link rel="preconnect" href="https://braintime.science" crossorigin>
 <link rel="canonical" href="https://braintime.science/hi/">
-<meta http-equiv="refresh" content="0;url=https://braintime.science/hi/">
+<style>html{background:#f7f6f2;color:#1d2327;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{opacity:0;animation:bt .01s 2.2s forwards}@keyframes bt{to{opacity:1}}</style>
+<script>(()=>{const d=document.documentElement.dataset,p=d.primary,f=d.fallback;if(!p||!f)return;const h=/^#[A-Za-z0-9._-]{1,80}$/.test(location.hash)?location.hash:"";let done=false;const go=u=>{if(!done){done=true;clearTimeout(t);location.replace(u+h);}};const ac=new AbortController();const t=setTimeout(()=>{ac.abort();go(f);},2000);fetch(p,{method:"HEAD",mode:"cors",cache:"no-store",credentials:"omit",redirect:"follow",signal:ac.signal}).then(r=>go(r.ok&&/^text\/html\b/i.test(r.headers.get("content-type")||"")?p:f)).catch(()=>go(f));})();</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://braintime.science/hi/"></noscript>
 <title>Braintime Laboratory</title>
 </head>
 <body>
 <main>
 <h1>Braintime Laboratory</h1>
 <p>Our address has changed. <a href="https://braintime.science/hi/">Continue to https://braintime.science/hi/</a></p>
+<p>Backup address: <a href="https://braintimelab.github.io/hi/">https://braintimelab.github.io/hi/</a></p>
 </main>
 </body>
 </html>
